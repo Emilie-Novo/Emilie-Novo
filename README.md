@@ -28,9 +28,9 @@ Administratrice d'infrastructures sécurisées en fin de formation (titre de niv
 
 | Projet | En bref |
 |---|---|
-| [lab-ferme-rds-haute-disponibilite](https://github.com/TON-PSEUDO/lab-ferme-rds-haute-disponibilite) | Ferme RDS avec Connection Broker en haute disponibilité : maquette complète, durcissement ANSSI, sauvegarde, recette de 37 tests |
-| [zabbix-reduction-bruit-alertes](https://github.com/TON-PSEUDO/zabbix-reduction-bruit-alertes) | Méthode pour réduire le bruit des alertes Zabbix en production sans masquer les vraies pannes |
-| [supervision-ferme-rds-zabbix-grafana](https://github.com/TON-PSEUDO/supervision-ferme-rds-zabbix-grafana) | Modèles Zabbix et tableaux de bord Grafana pour mesurer l'usage réel d'une ferme RDS et suivre des pare-feux |
+| [lab-ferme-rds-haute-disponibilite](https://github.com/Emilie-Novo/lab-ferme-rds-haute-disponibilite) | Ferme RDS avec Connection Broker en haute disponibilité : maquette complète, durcissement ANSSI, sauvegarde, recette de 37 tests |
+| [zabbix-reduction-bruit-alertes](https://github.com/Emilie-Novo/zabbix-reduction-bruit-alertes) | Méthode pour réduire le bruit des alertes Zabbix en production sans masquer les vraies pannes |
+| [supervision-ferme-rds-zabbix-grafana](https://github.com/Emilie-Novo/supervision-ferme-rds-zabbix-grafana) | Modèles Zabbix et tableaux de bord Grafana pour mesurer l'usage réel d'une ferme RDS et suivre des pare-feux |
 
 ## 🎓 Parcours
 
@@ -40,4 +40,4 @@ Administratrice d'infrastructures sécurisées en fin de formation (titre de niv
 
 ## 📫 Me contacter
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Émilie%20Novo-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/TON-URL-LINKEDIN)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Émilie%20Novo-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emilienovo)
